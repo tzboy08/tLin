@@ -1,5 +1,5 @@
 <template>
-    <div class="hd-layout mix w-full h-full">
+    <div class="tlin-layout mix w-full h-full">
         <LayoutHeader v-bind="props"/>
         <div class="layout-content">
             <LayoutSlider v-bind="props"/>
@@ -19,7 +19,7 @@ const props = withDefaults(defineProps<LayoutProps>(),{});
 </script>
 
 <style lang="scss" scoped>
-.hd-layout.mix{
+.tlin-layout.mix{
     display: flex;
     flex-direction: column;
     overflow: hidden;

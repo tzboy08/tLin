@@ -1,5 +1,5 @@
 <template>
-    <div class="hd-layout w-screen h-screen">
+    <div class="tlin-layout w-screen h-screen">
         <Suspense>
             <MixLayout 
                 :menus="menuStore.getMenus()"
@@ -40,8 +40,16 @@ const menuStore = useMenuStore();
 </script>
 
 <style lang="scss" scoped>
-.hd-layout {
+.tlin-layout {
     --header-height: 50px;
     --slider-width: 224px;
+    // 内容背景颜色
+    --content-bg-color:#fff;
+    // 内容padding
+    --content-padding: 10px;
+    // 页面背景颜色
+    --page-bg-color: #f0f2f5;
+    // 页面padding
+    --page-padding: 20px;
 }
 </style>
