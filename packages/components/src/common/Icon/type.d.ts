@@ -1,7 +1,7 @@
 export type IconProps = {
-    name: string,
-    size?: number,
-    color?: string,
-    strokeWidth?: number,
-    defaultClass?: string,
-}
+    name: string;
+    size?: string;
+    color?: string;
+    strokeWidth?: number;
+    defaultClass?: string;
+};

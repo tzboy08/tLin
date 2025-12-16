@@ -7,6 +7,8 @@ const formatColumns = (columns: TableColumnType[]):TableColumnData => {
             const { children, ...rest } = item;
             return {
                 ...rest,
+                title: item.label,
+                dataIndex: item.field,
                 children: children ? format(children) : undefined
             }
         })

@@ -1,0 +1,18 @@
+body {
+    --border-radius-none: 0;
+    --border-radius-small: 4px;
+    --border-radius-medium: 8px;
+    --border-radius-large: 16px;
+    --border-radius-circle: 50%;
+
+    --arcoblue-1: 230, 247, 255;
+    --arcoblue-2: 186, 231, 255;
+    --arcoblue-3: 145, 213, 255;
+    --arcoblue-4: 105, 192, 255;
+    --arcoblue-5: 64, 169, 255;
+    --arcoblue-6: 24, 144, 255;
+    --arcoblue-7: 9, 109, 217;
+    --arcoblue-8: 0, 80, 179;
+    --arcoblue-9: 0, 58, 140;
+    --arcoblue-10: 0, 39, 102;
+}

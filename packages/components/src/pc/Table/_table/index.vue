@@ -10,28 +10,28 @@ import { TableOptionsType } from './type';
 import { TableColumnData } from '@arco-design/web-vue';
 import formatColumns from './_format/columns';
 
-const props = withDefaults(defineProps<{
-    options: TableOptionsType
-}>(), {
-})
+const props = withDefaults(
+    defineProps<{
+        options: TableOptionsType;
+    }>(),
+    {}
+);
 
 // 表格本身的列配置
 const TBcolumns = ref<TableColumnData>([]);
 
-const init = ()=>{
+const init = () => {
     TBcolumns.value = formatColumns(props.options.columns);
-}
+    console.log(TBcolumns.value);
+};
 
-onMounted(()=>{
+onMounted(() => {
     init();
-})
-
+});
 </script>
 
 <style lang="scss" scoped>
-.tlin-table-table{
-    background-color: var(--content-bg-color, #fff);
-    padding: var(--content-padding);
+.tlin-table-table {
     box-sizing: border-box;
     height: 100%;
 }
