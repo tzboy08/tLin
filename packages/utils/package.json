@@ -1,0 +1,11 @@
+{
+  "name": "@tlin/utils",
+  "version": "1.0.0",
+  "description": "",
+  "main": "./src/index.ts",
+  "peerDependencies": {
+    "vue": ">=3.0.0"
+  },
+  "license": "ISC",
+  "packageManager": "pnpm@10.24.0"
+}

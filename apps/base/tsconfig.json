@@ -1,0 +1,18 @@
+{
+  // 集成基础配置
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "jsx": "preserve",
+    "jsxImportSource": "vue",
+    "lib": ["ESNext", "DOM", "DOM.Iterable"],
+    "useDefineForClassFields": true,
+    "moduleResolution": "bundler",
+    "declaration": false,
+    "types": ["vite/client"],
+    "paths": {
+      "#/*": ["./src/*"],
+      "@tlin/*": ["../../packages/*/src"]
+    }
+  },
+  "include": ["../packages/*/src", "src"]
+}

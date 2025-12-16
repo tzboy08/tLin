@@ -1,0 +1,34 @@
+# Logs
+logs
+*.log
+*-debug.log*
+
+**/node_modules
+**/.DS_Store
+**/dist
+coverage
+*.local
+*-lock.json
+*-lock.yaml
+
+# Editor directories and files
+#.vscode/*
+!.vscode/extensions.json
+.idea
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.git/
+
+*.tsbuildinfo
+
+.eslintcache
+
+# Cypress
+/cypress/videos/
+/cypress/screenshots/
+
+# Vitest
+__screenshots__/

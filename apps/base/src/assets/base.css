@@ -1,0 +1,22 @@
+/* color palette from <https://github.com/vuejs/theme> */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  font-weight: normal;
+}
+
+/* @font-face {
+    font-family: 'apple';
+    src: url('./fonts/apple-default.ttf'),url('./fonts/apple-1.ttf'),
+    url('./fonts/apple-2.ttf'),url('./fonts/apple-3.ttf'),
+    url('./fonts/apple-4.ttf');
+} */
+
+html{
+  /* font-family: "apple", blinkmacsystemfont, "Segoe UI", roboto, "Helvetica Neue", arial, "Noto Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji"!important; */
+}
+body{
+  --menu-item-active-color: var(--primary-6);
+}

@@ -1,0 +1,12 @@
+{
+  "name": "@tlin/request",
+  "version": "1.0.0",
+  "description": "",
+  "type": "module",
+  "main": "index.ts",
+  "dependencies": {
+    "@types/mockjs": "^1.0.10",
+    "axios": "^1.13.2",
+    "mockjs": "^1.1.0"
+  }
+}

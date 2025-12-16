@@ -1,0 +1,36 @@
+{
+  "name": "@tlin/components",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {},
+  "main": "./src/index.ts",
+  "peerDependencies": {
+    "vue": ">=3.0.0",
+    "vue-router": ">=4.0.0",
+    "@tlin/stores": "1"
+  },
+  "exports": {
+    "./arco": {
+      "types": "./src/arco/index.ts",
+      "default": "./src/arco/index.ts"
+    },
+    "./common": {
+      "types": "./src/common/index.ts",
+      "default": "./src/common/index.ts"
+    },
+    "./pc": {
+      "types": "./src/pc/index.ts",
+      "default": "./src/pc/index.ts"
+    }
+  },
+  "license": "ISC",
+  "packageManager": "pnpm@10.24.0",
+  "dependencies": {
+    "@arco-design/web-vue": "^2.57.0",
+    "@types/lodash-es": "^4.17.12",
+    "lodash": "^4.17.21",
+    "lodash-es": "^4.17.21",
+    "lucide-vue-next": "^0.557.0",
+    "tailwindcss": "^4.1.17"
+  }
+}
