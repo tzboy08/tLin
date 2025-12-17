@@ -2,19 +2,24 @@
     <Page>
         <Table :options="options">
             <template #toolbar-actions>
-                <a-button type="primary">新增</a-button>
+                <a-button type="primary" @click="() => (visible = true)">新增</a-button>
             </template>
         </Table>
+
+        <a-drawer v-model:visible="visible"> drawer </a-drawer>
     </Page>
 </template>
 <script lang="ts" setup>
 import { Page, Table } from '@tlin/components/pc';
+import { getDemotablePageList } from '#/api/common/demo/index';
 import { ref } from 'vue';
 
 const options = ref({
     search: {
-        request: (params: Record<string, string>) => {
-            console.log(params);
+        // eslint-disable-next-line @typescript-eslint/no-explicit-any
+        request: async (params: Record<string, any>) => {
+            const { data } = await getDemotablePageList();
+            return data;
         },
         items: [
             {
@@ -33,15 +38,15 @@ const options = ref({
     columns: [
         {
             label: '序号',
-            field: 'index',
+            type: 'index',
         },
         {
             label: '姓名',
-            field: 'name',
+            field: 'trueName',
         },
         {
-            label: '年龄',
-            field: 'age',
+            label: '昵称',
+            field: 'nickName',
         },
         {
             label: '性别',
@@ -60,4 +65,6 @@ const options = ref({
         },
     ],
 });
+
+const visible = ref(false);
 </script>

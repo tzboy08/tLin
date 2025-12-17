@@ -16,8 +16,12 @@ import { TableSearchType } from './type';
 
 withDefaults(defineProps<TableSearchType>(), {});
 
+const emit = defineEmits(['search']);
+
 // 提交查询
-const handleSubmit = () => {};
+const handleSubmit = () => {
+    emit('search');
+};
 </script>
 
 <style lang="scss" scoped>

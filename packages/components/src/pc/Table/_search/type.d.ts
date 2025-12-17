@@ -3,7 +3,7 @@ import { FormItemType } from '../../Form/type';
 
 // 表格 搜索表单配置
 export type TableSearchType = {
-    request: Promise<any>;
+    request: (params: Record<string, any>) => Promise<any>;
     items: FormItemType[];
 };
 

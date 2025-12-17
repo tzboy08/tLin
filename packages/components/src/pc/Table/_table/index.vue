@@ -1,6 +1,6 @@
 <template>
     <div class="tlin-table-table">
-        <a-table :columns="TBcolumns"></a-table>
+        <a-table :columns="TBcolumns" :data="data"></a-table>
     </div>
 </template>
 
@@ -13,6 +13,8 @@ import formatColumns from './_format/columns';
 const props = withDefaults(
     defineProps<{
         options: TableOptionsType;
+        // eslint-disable-next-line @typescript-eslint/no-explicit-any
+        data: any[];
     }>(),
     {}
 );
@@ -22,7 +24,6 @@ const TBcolumns = ref<TableColumnData>([]);
 
 const init = () => {
     TBcolumns.value = formatColumns(props.options.columns);
-    console.log(TBcolumns.value);
 };
 
 onMounted(() => {

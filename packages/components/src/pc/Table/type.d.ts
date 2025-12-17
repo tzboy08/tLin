@@ -1,4 +1,6 @@
-import { TableOptionsType } from "./_table/type"
-import { TableSearchOptionsType } from "./_search/type"
+import { TableOptionsType } from './_table/type';
+import { TableSearchPropsType } from './_search/type';
 
-export type TablePropsType = TableOptionsType & TableSearchOptionsType &{}
+export type TablePropsType = TableOptionsType & {
+    search: TableSearchPropsType;
+};

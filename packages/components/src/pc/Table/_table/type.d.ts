@@ -2,7 +2,8 @@
 
 // 表格列配置
 export type TableColumnType = {
-    field: string;
+    type?: string;
+    field?: string;
     label?: string;
     // 是否显示省略号
     ellipsis?: boolean;
@@ -10,9 +11,9 @@ export type TableColumnType = {
     tooltip?: boolean | Record<string, any>;
     children?: TableColumnType[];
     format?: (data: any) => string;
-    render?:(data: { record: Record<string, any>; column: TableColumnType; rowIndex: number; }) => VNodeChild
-}
+    render?: (data: { record: Record<string, any>; column: TableColumnType; rowIndex: number }) => Component | string;
+};
 
 export type TableOptionsType = {
     columns: TableColumnType[];
-}
+};
